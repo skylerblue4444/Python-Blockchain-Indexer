@@ -1,0 +1,1 @@
+print('Starting Python-Blockchain-Indexer service...')\n
